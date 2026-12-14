@@ -94,7 +94,7 @@
   <p><strong>Prueba extra, la que de verdad importa:</strong> pedidle a alguien de
   <strong>otro equipo</strong> que haga vuestros signos y probad el modelo con
   <em>sus</em> manos (delante de la cámara, o con unas fotos suyas hechas al momento si no
-  tenéis webcam). Anotad el resultado aparte. Casi siempre baja, y esa bajada es el hallazgo más
+  tenéis webcam). Anotad su porcentaje de acierto en el apartado 2, en la línea «cuando lo probó otro equipo». Casi siempre baja, y esa bajada es el hallazgo más
   interesante de toda la unidad.</p>
 </div>
 
@@ -109,7 +109,7 @@
     son demasiado parecidos para el número de imágenes que tenéis.</li>
   </ol>
   <p>Y después de cualquier cambio, <strong>hay que volver a entrenar</strong>: el modelo no se
-  actualiza solo.</p>
+  actualiza solo. Anotad en el apartado 2 qué cambiasteis y qué pasó al volver a entrenar.</p>
 </div>
 
 <div class="bloque bloque-resuelto">
@@ -135,7 +135,9 @@
   </ol>
   <p>Ese <code>si</code> con la confianza es lo que separa un programa de clase de uno bien
   hecho: <strong>un sistema que sabe cuándo no está seguro</strong> es mucho más útil que uno
-  que siempre responde algo. El 70 es el número de este ejemplo, no el vuestro.</p>
+  que siempre responde algo. Ese número a partir del cual el programa da por buena la respuesta se
+  llama <strong>umbral</strong>: si la confianza lo supera, el programa responde; si no, avisa de que
+  no está seguro. El 70 es el número de este ejemplo, no el vuestro.</p>
   <p><strong>Vuestro programa: el umbral lo decidís vosotros.</strong> Mirad la tabla de vuestra
   prueba honrada: ¿con qué confianza acertaba vuestro modelo y con qué confianza fallaba? Elegid el
   umbral a partir de esos números y decidid qué hace el programa cuando no está seguro (qué dice,
@@ -200,7 +202,8 @@ solo si le ha salido bien o mal.</p>
   <p class="bloque-titulo">Actividad 9 — Ved aprender a una máquina de cerillas</p>
   <p>En 1961, mucho antes de que existieran los ordenadores personales, Donald Michie construyó
   una máquina que aprendía a jugar al tres en raya. No tenía electrónica: eran
-  <strong>304 cajas de cerillas</strong>, una por cada posición posible del tablero, llenas de
+  <strong>304 cajas de cerillas</strong>, una por cada posición del tablero que se podía encontrar
+  al jugar (las que son iguales al girar el tablero o verlo en un espejo contaban como una sola), llenas de
   bolitas de colores. Cada color era una jugada.</p>
   <p>Funcionaba así: para mover, se sacaba una bolita al azar de la caja de la posición actual.
   Si la máquina <strong>ganaba</strong>, se le añadían bolitas de los colores que había jugado
@@ -224,17 +227,23 @@ solo si le ha salido bien o mal.</p>
     <li>¿Qué pasaría si jugarais siempre igual, haciendo siempre la misma partida?</li>
     <li>MENACE necesita perder muchas veces para aprender. ¿Os parece un problema? ¿En qué
     situaciones del mundo real <strong>no</strong> se puede aprender así?</li>
+    <li>Y una de repaso: vuestro reconocedor de signos, ¿aprende como MENACE o de otra forma?
+    ¿Por qué?</li>
   </ul>
 </div>
 
 <figure>
   <img src="../content/resources/tablero_go.jpg" alt="Tablero de Go">
-  <figcaption>La IA que ganó al campeón mundial de Go en 2016 aprendió exactamente así, con
-  aprendizaje por refuerzo: jugando millones de partidas contra sí misma y quedándose con lo
-  que la hacía ganar. La diferencia con MENACE es la escala, no la idea.</figcaption>
+  <figcaption>La IA que ganó al campeón mundial de Go en 2016 aprendió en dos pasos: primero
+  estudió más de cien mil partidas de jugadores expertos (aprendizaje supervisado) y después jugó
+  millones de partidas contra sí misma, quedándose con lo que la hacía ganar (aprendizaje por
+  refuerzo). En esa segunda parte, la diferencia con MENACE es la escala, no la idea.</figcaption>
 </figure>
 
 <h2>Los dos aprendizajes, cara a cara</h2>
+<p>La tabla pone los dos aprendizajes uno al lado del otro: cada fila compara una cosa (qué recibe
+la máquina, quién sabe la respuesta, cómo mejora, para qué sirve y cuál es su punto débil). Os
+servirá para repasar y para la última pregunta del apartado 3 de la reflexión.</p>
 <table class="tabla-datos">
   <thead><tr><th></th><th>Aprendizaje supervisado<br><em>(lo que habéis hecho)</em></th><th>Aprendizaje por refuerzo<br><em>(MENACE)</em></th></tr></thead>
   <tbody>

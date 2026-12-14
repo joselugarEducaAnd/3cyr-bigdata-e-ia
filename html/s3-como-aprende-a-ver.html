@@ -96,7 +96,19 @@ señalando perros: «mira, un perro», «ese también es un perro».</p>
 <h2>3. Las tres fases del aprendizaje supervisado</h2>
 <p>El tipo de aprendizaje que vais a usar se llama <strong>supervisado</strong> porque una
 persona (vosotros) le dice a la máquina la respuesta correcta de cada ejemplo. Tiene siempre
-tres fases:</p>
+tres fases. Piensa en el perro de antes. Primero alguien reúne fotos y le pone a cada una su
+etiqueta: «perro» o «gato». Cada una de esas categorías es una <strong>clase</strong>, y todas las
+fotos ya etiquetadas forman el <strong>conjunto de datos</strong>. Después, la máquina analiza ese
+conjunto, busca lo que tienen en común las fotos de cada clase y construye el
+<strong>modelo</strong>. Por último, se le enseñan fotos nuevas, que no estaban en el conjunto,
+para ver si acierta. El modelo no contesta solo «perro»: dice también con qué seguridad lo cree, en
+porcentaje («perro, con un 90&nbsp;%»). Esa seguridad se llama <strong>confianza</strong>.</p>
+
+<p>Ojo con un nombre. La fase 1 se llama <em>Entrenamiento</em> porque en ella se preparan los
+ejemplos con los que se entrena. Pero cuando leas «entrenar el modelo» o «volver a entrenar», se
+habla de la fase 2: la máquina aprende de esos ejemplos y construye el modelo.</p>
+
+<p>La tabla resume las tres fases: qué ocurre en cada una y quién lo hace.</p>
 
 <figure><img src="../content/resources/proceso_datos_modelo.png" alt="Esquema: los datos de ejemplo entran en LearningML y se obtiene un modelo"></figure>
 
@@ -169,11 +181,11 @@ qué signo es y actuará mostrando la letra en pantalla.</p>
       <tr><td>Datos</td><td>Que las imágenes sean suficientes, variadas y estén bien etiquetadas. Guarda el archivo <code>.json</code> al terminar cada sesión.</td></tr>
       <tr><td>Entrenamiento</td><td>Ejecutar el aprendizaje, probar el modelo y anotar los resultados.</td></tr>
       <tr><td>Programación</td><td>El programa de Scratch que usa el modelo.</td></tr>
-      <tr><td>Presentación</td><td>La demo final y la reflexión de la S7.</td></tr>
+      <tr><td>Presentación</td><td>La demo final y la reflexión final.</td></tr>
     </tbody>
   </table>
   <p>Anotad el reparto en un archivo de texto llamado <code>reparto.txt</code> (qué papel tiene
-  cada persona, sin apellidos) y guardadlo: lo subiréis en la <strong>sesión 4</strong> a la tarea
+  cada persona, sin apellidos) y guardadlo: lo subiréis en la <strong>sesión siguiente</strong> a la tarea
   del reto, que todavía no está abierta.</p>
 </div>
 
