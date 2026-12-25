@@ -1,11 +1,11 @@
 <!DOCTYPE html>
-<html lang="es" id="exe-20260728120000PAGE06">
+<html lang="es" id="exe-20261225100000PAGE06">
 <head>
 <meta charset="utf-8">
 <meta name="generator" content="eXeLearning v4.0.6">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="exe-pass-score" content="5">
-<title>S6 · Entrenar y aprender por refuerzo | Enseña a la máquina: datos, sesgos e inteligencia artificial</title>
+<title>S7 · Programar y aprender por refuerzo | Enseña a la máquina: datos, sesgos e inteligencia artificial</title>
 <link rel="icon" type="image/x-icon" href="../libs/favicon.ico">
 <meta name="description" content="Unidad de inteligencia artificial y Big Data para 3.º de ESO (Computación y Robótica): datos y metadatos, scraping, aprendizaje automático supervisado con LearningML, aprendizaje por refuerzo y reflexión sobre sesgos y ética de la IA. Reto: reconocedor de signos de la lengua de signos española.">
 <script>document.querySelector("html").classList.add("js");</script><script src="../libs/jquery/jquery.min.js"> </script><script src="../libs/common_i18n.js"> </script><script src="../libs/common.js"> </script><script src="../libs/exe_export.js"> </script><script src="../libs/bootstrap/bootstrap.bundle.min.js"> </script><link rel="stylesheet" href="../libs/bootstrap/bootstrap.min.css">
@@ -15,7 +15,7 @@
 </head>
 <body class="exe-export exe-web-site">
 <script>document.body.className+=" js"</script>
-<div class="exe-content exe-export pre-js siteNav-hidden"><a href="#20260728120000PAGE06" id="skipNav">Skip to content</a> <nav id="siteNav">
+<div class="exe-content exe-export pre-js siteNav-hidden"><a href="#20261225100000PAGE06" id="skipNav">Skip to content</a> <nav id="siteNav">
 <ul>
 <li> <a href="../index.html" class="main-node no-ch">Inicio</a>
 </li>
@@ -29,145 +29,97 @@
 </li>
 <li> <a href="../html/s5-vuestros-signos.html" class="no-ch">S5 · Vuestros signos</a>
 </li>
-<li class="active"> <a href="../html/s6-entrenar-y-aprender-por-refuerzo.html" class="active no-ch">S6 · Entrenar y aprender por refuerzo</a>
+<li> <a href="../html/s6-entrenar-medir-y-mejorar.html" class="no-ch">S6 · Entrenar, medir y mejorar</a>
 </li>
-<li> <a href="../html/s7-demo-sesgos-y-etica.html" class="no-ch">S7 · Demo, sesgos y ética</a>
+<li class="active"> <a href="../html/s7-programar-y-aprender-por-refuerzo.html" class="active no-ch">S7 · Programar y aprender por refuerzo</a>
+</li>
+<li> <a href="../html/s8-demo-sesgos-y-etica.html" class="no-ch">S8 · Demo, sesgos y ética</a>
 </li>
 <li> <a href="../html/chuleta.html" class="no-ch">Chuleta</a>
 </li>
 <li> <a href="../html/para-ir-mas-alla.html" class="no-ch">Para ir más allá</a>
 </li>
 </ul>
-</nav><main id="20260728120000PAGE06" class="page"> 
-<header class="main-header"> <p class="page-counter"> <span class="page-counter-label">Página </span><span class="page-counter-content"> <strong class="page-counter-current-page">7</strong><span class="page-counter-sep">/</span><strong class="page-counter-total">10</strong></span></p>
+</nav><main id="20261225100000PAGE06" class="page"> 
+<header class="main-header"> <p class="page-counter"> <span class="page-counter-label">Página </span><span class="page-counter-content"> <strong class="page-counter-current-page">8</strong><span class="page-counter-sep">/</span><strong class="page-counter-total">11</strong></span></p>
 
 <div class="package-header"><p class="package-title">Enseña a la máquina: datos, sesgos e inteligencia artificial</p></div>
-<div class="page-header"><h1 class="page-title">S6 · Entrenar y aprender por refuerzo</h1></div>
-</header><div id="page-content-20260728120000PAGE06" class="page-content">
-<article id="20260728120000BLK006" class="box no-header">
+<div class="page-header"><h1 class="page-title">S7 · Programar y aprender por refuerzo</h1></div>
+</header><div id="page-content-20261225100000PAGE06" class="page-content">
+<article id="20261225100000BLK006" class="box no-header">
 <header class="box-head no-icon">
 <button class="box-toggle box-toggle-on" title="Toggle content">
 <span>Toggle content</span>
 </button></header>
 <div class="box-content">
-<div id="20260728120000IDEV006" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;20260728120000IDEV006&quot;}">
+<div id="20261225100000IDEV006" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;20261225100000IDEV006&quot;}">
 <style>.exe-content{--chrome:#0e5a63;--chrome-osc:#084049;--chrome-tinte:#e6f1f2;--chrome-linea:#c3dde0;}</style><div class="bloque bloque-teoria">
   <p class="bloque-titulo">De qué va esta sesión</p>
-  <p>Dos partes. Primero terminaréis vuestro reconocedor: entrenar, medir, mejorar y programarlo
-  en Scratch. Después descubriréis que el aprendizaje supervisado que habéis usado
-  <strong>no es la única forma de aprender</strong> que tienen las máquinas: existe otra, el
-  <strong>aprendizaje por refuerzo</strong>, y vais a ver a un agente aprendiendo delante de
-  vuestros ojos.</p>
+  <p>Dos partes. En la primera termináis el reto: hacéis el programa de Scratch y lo entregáis. En la segunda
+  jugáis contra una máquina que aprendió <strong>de otra forma</strong>, sin fotos ni etiquetas. Esa parte no se usa en
+  vuestro programa: sirve para saber que hay más de una manera de aprender.</p>
 </div>
 
-<h2>Parte A · Entrenad, medid, mejorad</h2>
-
+<h2>Parte A · El programa del reto</h2>
 <div class="bloque bloque-resuelto">
-  <p class="bloque-titulo">1. Recuperad el trabajo y entrenad</p>
-  <ol>
-    <li>Descargad de Classroom vuestro <code>reto_signos.json</code>.</li>
-    <li>Abrid <a href="https://learningml.org/lml-editor/?locale=es" target="_blank" rel="noopener">el
-    editor de LearningML</a> → <strong>«Reconocimiento de imágenes»</strong> → menú
-    <strong>Archivo</strong> → <em>«Subir conjunto de datos desde tu ordenador»</em> y elegid
-    el archivo.</li>
-    <li>Comprobad que están todas las clases con sus imágenes.</li>
-    <li>Zona <em>Aprender</em> → <strong>«Aprender a reconocer imágenes»</strong>.</li>
-  </ol>
-</div>
-
-<div class="bloque bloque-actividad">
-  <p class="bloque-titulo">2. La prueba honrada</p>
-  <p>Coged las imágenes que reservasteis en la S5 —las que <strong>no</strong> metisteis en
-  ninguna clase— y probad el modelo con ellas, en la zona <em>Probar</em>
-  («Tomar desde la cámara» o «Subir imágenes», según tengáis webcam o no). Rellenad esta tabla
-  en el <strong>apartado 2 del documento de reflexión</strong>:</p>
-  <table class="tabla-datos">
-    <thead><tr><th>Prueba</th><th>Signo real</th><th>Qué dijo el modelo</th><th>Confianza</th><th>¿Acertó?</th></tr></thead>
-    <tbody>
-      <tr><td>1</td><td></td><td></td><td>%</td><td></td></tr>
-      <tr><td>2</td><td></td><td></td><td>%</td><td></td></tr>
-      <tr><td>3</td><td></td><td></td><td>%</td><td></td></tr>
-      <tr><td>…</td><td></td><td></td><td>%</td><td></td></tr>
-    </tbody>
-  </table>
-  <p>Y calculad: <strong>aciertos ÷ pruebas × 100 = ____ % de acierto</strong>.</p>
-  <p><strong>Prueba extra, la que de verdad importa:</strong> pedidle a alguien de
-  <strong>otro equipo</strong> que haga vuestros signos y probad el modelo con
-  <em>sus</em> manos (delante de la cámara, o con unas fotos suyas hechas al momento si no
-  tenéis webcam). Anotad su porcentaje de acierto en el apartado 2, en la línea «cuando lo probó otro equipo». Casi siempre baja, y esa bajada es el hallazgo más
-  interesante de toda la unidad.</p>
-</div>
-
-<div class="marco marco-formula">
-  <p class="marco-titulo">3. Cómo mejorar un modelo (por orden de eficacia)</p>
-  <ol>
-    <li><strong>Más variedad</strong> en las clases que fallan: otras manos, otras distancias,
-    otra luz. Es lo que más resultado da.</li>
-    <li><strong>Equilibrar</strong>: subir el número de imágenes de la clase con menos.</li>
-    <li><strong>Limpiar</strong>: borrar las imágenes movidas, cortadas o dudosas.</li>
-    <li><strong>Separar mejor las clases</strong>: si dos signos se confunden siempre, quizá
-    son demasiado parecidos para el número de imágenes que tenéis.</li>
-  </ol>
-  <p>Y después de cualquier cambio, <strong>hay que volver a entrenar</strong>: el modelo no se
-  actualiza solo. Anotad en el apartado 2 qué cambiasteis y qué pasó al volver a entrenar.</p>
-</div>
-
-<div class="bloque bloque-resuelto">
-  <p class="bloque-titulo">4. El programa final en Scratch</p>
-  <p>Pulsad el botón del gatito para abrir
-  <a href="https://learningml.org/lml-scratch/?locale=es" target="_blank" rel="noopener">el
-  editor de programación</a> con vuestro modelo cargado.</p>
-  <p><strong>Primero, un ejemplo</strong> con otro modelo: el de piedra, papel o tijera de la
-  sesión 4. Este programa solo contesta cuando el modelo está bastante seguro:</p>
-  <ol>
+  <p class="bloque-titulo">1. Primero, un ejemplo</p>
+  <p>Este programa usa el modelo de piedra, papel o tijera. Solo contesta cuando el modelo está bastante seguro:</p>
+  <ul>
     <li><code>al hacer clic en 🏳</code></li>
-    <li><code>Turn video [ON]</code></li>
     <li><code>por siempre</code>:
       <ul>
-        <li><code>si &lt;(Confidence for item (Video Image)) &gt; 70&gt; entonces</code>
-          <ul><li><code>decir (Classify item (Video Image)) durante 2 segundos</code></li></ul>
+        <li><code>siguiente disfraz</code></li>
+        <li><code>si &lt;(Confidence for item (disfraz actual)) &gt; 70&gt; entonces</code>
+          <ul><li><code>decir (Classify item (disfraz actual)) durante 2 segundos</code></li></ul>
         </li>
         <li><code>si no</code>
-          <ul><li><code>decir "No lo veo claro, acércate más" durante 2 segundos</code></li></ul>
+          <ul><li><code>decir "No lo veo claro" durante 2 segundos</code></li></ul>
         </li>
       </ul>
     </li>
+  </ul>
+  <p>El número a partir del cual el programa da por buena la respuesta se llama <strong>umbral</strong>. Si la confianza
+  lo supera, responde; si no, avisa de que no está seguro. Un programa que sabe cuándo duda es mucho más útil que uno
+  que siempre contesta algo. El 70 es el número de este ejemplo, no el vuestro.</p>
+</div>
+<div class="bloque bloque-actividad">
+  <p class="bloque-titulo">2. Ahora, el vuestro</p>
+  <ol>
+    <li>Descargad de Moodle vuestro <code>reto_signos.json</code>, cargadlo en
+    <a href="https://learningml.org/lml-editor/?locale=es" target="_blank" rel="noopener">el editor de
+    LearningML</a>, pulsad <strong>«Aprender a reconocer imágenes»</strong> y después el <strong>botón del
+    gatito</strong>.</li>
+    <li>Descargad de Drive el <code>.zip</code> pequeño de la S5, donde están las de <code>prueba_signos</code>, y las fotos de <code>otro_equipo</code>, que hay que encoger. Subid las dos como <strong>disfraces</strong>. Las necesitaréis en la demo.</li>
+    <li><strong>Decidid vuestro umbral.</strong> Mirad la tabla de la prueba honrada: ¿con qué confianza acertaba
+    vuestro modelo y con cuál fallaba? Elegid el número a partir de ahí.</li>
+    <li><strong>Decidid qué hace el programa cuando no está seguro:</strong> qué dice o qué pide a la persona que
+    signa.</li>
+    <li>Montad el programa y comprobad que hace las dos cosas: responder y dudar.</li>
+    <li>Escribid en el <strong>apartado 2 de la reflexión</strong> qué umbral habéis elegido y por qué.</li>
   </ol>
-  <p>Ese <code>si</code> con la confianza es lo que separa un programa de clase de uno bien
-  hecho: <strong>un sistema que sabe cuándo no está seguro</strong> es mucho más útil que uno
-  que siempre responde algo. Ese número a partir del cual el programa da por buena la respuesta se
-  llama <strong>umbral</strong>: si la confianza lo supera, el programa responde; si no, avisa de que
-  no está seguro. El 70 es el número de este ejemplo, no el vuestro.</p>
-  <p><strong>Vuestro programa: el umbral lo decidís vosotros.</strong> Mirad la tabla de vuestra
-  prueba honrada: ¿con qué confianza acertaba vuestro modelo y con qué confianza fallaba? Elegid el
-  umbral a partir de esos números y decidid qué hace el programa cuando no está seguro (qué dice,
-  qué pide a la persona que signa). Escribid debajo de la tabla del apartado 2 de la reflexión el
-  umbral que habéis elegido y por qué.</p>
-  <p><strong>Sin webcam:</strong> subid vuestras fotos de prueba como <strong>disfraces</strong>
-  del objeto y sustituid <code>Turn video [ON]</code> por <code>siguiente disfraz</code> y
-  <code>Video Image</code> por <code>Current costume</code>, igual que hicisteis en la S4. Todo
-  lo demás del programa, incluido el <code>si</code> de la confianza, queda igual.</p>
-  <p class="destino-entrega"><strong>Se entrega en:</strong> tarea «Reto: reconocedor de lengua de signos» de Google Classroom.</p>
-  <p><strong>Ampliación opcional:</strong> que además cambie el fondo o el disfraz según el
-  signo, o que vaya guardando en
-  una lista los signos reconocidos para formar una frase.</p>
-  <p><strong>Guardad:</strong> <em>Archivo → Guardar en tu ordenador</em> →
-  <code>reto_signos.sb3</code> (lleva el modelo dentro) y también el
-  <code>reto_signos.json</code> actualizado. Los dos, a la tarea de Classroom.</p>
+  <p><strong>Si os sobra tiempo (voluntario):</strong> que cambie el fondo según el signo, o que guarde en una lista
+  los signos reconocidos para formar una palabra.</p>
+</div>
+<div class="bloque bloque-actividad">
+  <p class="bloque-titulo">3. Entregad el reto</p>
+  <p>Escribid <code>reto_signos</code> en el cuadro de arriba, donde pone <em>«Proyecto de Scratch»</em>, y después <em>Archivo → Guardar en tu ordenador</em>. Se descarga <code>reto_signos.sb3</code>. En la tarea <strong>«Reto: reconocedor de lengua de signos»</strong> de Moodle, pulsad <strong>Editar entrega</strong>, arrastrad <code>reto_signos.sb3</code> y comprobad que están los cinco archivos:</p>
+  <ul>
+    <li><code>reparto.txt</code></li>
+    <li><code>s4_piedra_papel_tijera.json</code> y <code>s4_piedra_papel_tijera.sb3</code></li>
+    <li><code>reto_signos.json</code>, el mejorado</li>
+    <li><code>reto_signos.sb3</code>, el programa con el modelo dentro</li>
+  </ul>
+  <p>Pulsad <strong>Guardar cambios</strong> y, <strong>ahora sí, «Enviar tarea»</strong>. Después ya no se puede
+  cambiar nada. Basta con que lo haga una persona del equipo.</p>
 </div>
 
 <h2>Parte B · Otra forma de aprender: el refuerzo</h2>
-
-<p>Todo lo que habéis hecho es <strong>aprendizaje supervisado</strong>: vosotros le disteis las
-respuestas correctas. Pero hay problemas en los que nadie conoce la respuesta correcta de
-antemano. ¿Cuál es la jugada «correcta» en el minuto 23 de una partida de ajedrez? ¿Cuánto tiene
-que doblar la rodilla un robot para no caerse?</p>
-
-<p>Para eso está el <strong>aprendizaje por refuerzo</strong>: el agente
-<strong>prueba</strong>, recibe un <strong>premio</strong> o un <strong>castigo</strong> según
-el resultado, y ajusta su comportamiento para conseguir más premios. Nadie le dice qué hacer;
-solo si le ha salido bien o mal.</p>
-
+<p>Vuestro reconocedor usa <strong>aprendizaje supervisado</strong>: vosotros le disteis las respuestas correctas. Pero
+hay problemas en los que nadie las conoce. ¿Cuál es la jugada «correcta» en el minuto 23 de una partida de ajedrez?
+¿Cuánto tiene que doblar la rodilla un robot para no caerse?</p>
+<p>Para eso está el <strong>aprendizaje por refuerzo</strong>: el agente <strong>prueba</strong>, recibe un
+<strong>premio</strong> o un <strong>castigo</strong> según el resultado, y cambia lo que hace para conseguir más
+premios. Nadie le dice qué hacer; solo si le ha salido bien o mal.</p>
 <div class="marco marco-teoria">
 <svg viewBox="0 0 800 230" xmlns="http://www.w3.org/2000/svg" role="img"
      aria-label="Bucle del aprendizaje por refuerzo: el agente actúa sobre el entorno y recibe una recompensa"
@@ -197,71 +149,48 @@ solo si le ha salido bien o mal.</p>
   </defs>
 </svg>
 </div>
-
 <div class="bloque bloque-actividad">
   <p class="bloque-titulo">Actividad 9 — Ved aprender a una máquina de cerillas</p>
-  <p>En 1961, mucho antes de que existieran los ordenadores personales, Donald Michie construyó
-  una máquina que aprendía a jugar al tres en raya. No tenía electrónica: eran
-  <strong>304 cajas de cerillas</strong>, una por cada posición del tablero que se podía encontrar
-  al jugar (las que son iguales al girar el tablero o verlo en un espejo contaban como una sola), llenas de
-  bolitas de colores. Cada color era una jugada.</p>
-  <p>Funcionaba así: para mover, se sacaba una bolita al azar de la caja de la posición actual.
-  Si la máquina <strong>ganaba</strong>, se le añadían bolitas de los colores que había jugado
-  (premio). Si <strong>perdía</strong>, se le quitaban (castigo). Al principio jugaba fatal.
-  Después de unas decenas de partidas, era casi imbatible.</p>
-  <p>Podéis jugar contra ella:
-  <a href="https://www.mscroggs.co.uk/menace/" target="_blank" rel="noopener">MENACE, la máquina
-  de cerillas</a> (la página está en inglés, pero se juega solo con el ratón: hacéis clic en una
-  casilla y ya).</p>
+  <p>En 1961, Donald Michie construyó una máquina que aprendía a jugar al tres en raya sin electrónica. Eran
+  <strong>304 cajas de cerillas</strong>, una por cada posición distinta que se podía encontrar (las simétricas cuentan como una), llenas de bolitas de colores. Cada color era
+  una jugada. Para mover, se sacaba una bolita al azar de la caja de esa posición. Si la máquina
+  <strong>ganaba</strong>, se añadían bolitas de los colores que había jugado (premio). Si <strong>perdía</strong>, se
+  quitaban (castigo). Se llama MENACE.</p>
   <ol>
-    <li>Jugad <strong>10 partidas seguidas</strong> intentando ganar siempre. Anotad el
-    resultado de cada una.</li>
-    <li>Jugad <strong>otras 15</strong>. ¿Notáis diferencia? ¿A partir de qué partida os cuesta
-    más ganar?</li>
-    <li>Mirad las cajas mientras jugáis: veréis cómo cambian las cantidades de bolitas.</li>
+    <li>Abrid <a href="https://www.mscroggs.co.uk/menace/" target="_blank" rel="noopener">MENACE</a>. Está en inglés, pero
+    se juega solo con el ratón.</li>
+    <li>Jugad <strong>10 partidas</strong> intentando ganar siempre y anotad quién gana cada una. Mirad cómo cambian las
+    bolitas de las cajas.</li>
+    <li>Jugad <strong>otras 10</strong>. ¿Os cuesta más ganar?</li>
   </ol>
-  <p><strong>Responded en el apartado 3 del documento de reflexión</strong> (tarea «Reflexión sobre datos, sesgos y ética» de Classroom):</p>
+  <p><strong>Responded en el apartado 3 del documento de reflexión.</strong> Si no os da tiempo, lo termináis en casa antes
+  de la próxima sesión.</p>
   <ul>
-    <li>¿Alguien le ha dicho a MENACE cuál es la jugada correcta en cada posición? Entonces,
-    ¿cómo lo ha aprendido?</li>
-    <li>¿Qué pasaría si jugarais siempre igual, haciendo siempre la misma partida?</li>
-    <li>MENACE necesita perder muchas veces para aprender. ¿Os parece un problema? ¿En qué
-    situaciones del mundo real <strong>no</strong> se puede aprender así?</li>
-    <li>Y una de repaso: vuestro reconocedor de signos, ¿aprende como MENACE o de otra forma?
-    ¿Por qué?</li>
+    <li>¿Alguien le ha dicho a MENACE cuál es la jugada correcta? Entonces, ¿cómo lo ha aprendido?</li>
+    <li>¿Qué pasaría si jugarais siempre la misma partida?</li>
+    <li>MENACE necesita perder muchas veces para aprender. ¿En qué situaciones del mundo real <strong>no</strong> se puede
+    aprender así?</li>
+    <li>Y vuestro reconocedor de signos, ¿aprende como MENACE o de otra forma? ¿Por qué?</li>
   </ul>
 </div>
-
 <figure>
   <img src="../content/resources/tablero_go.jpg" alt="Tablero de Go">
-  <figcaption>La IA que ganó al campeón mundial de Go en 2016 aprendió en dos pasos: primero
-  estudió más de cien mil partidas de jugadores expertos (aprendizaje supervisado) y después jugó
-  millones de partidas contra sí misma, quedándose con lo que la hacía ganar (aprendizaje por
-  refuerzo). En esa segunda parte, la diferencia con MENACE es la escala, no la idea.</figcaption>
+  <figcaption>La IA que ganó al campeón mundial de Go en 2016 aprendió en dos pasos: primero estudió partidas de personas
+  expertas (supervisado) y después jugó millones contra sí misma (refuerzo). En esa segunda parte, la diferencia con MENACE
+  es la escala, no la idea.</figcaption>
 </figure>
-
-<h2>Los dos aprendizajes, cara a cara</h2>
-<p>La tabla pone los dos aprendizajes uno al lado del otro: cada fila compara una cosa (qué recibe
-la máquina, quién sabe la respuesta, cómo mejora, para qué sirve y cuál es su punto débil). Os
-servirá para repasar y para la última pregunta del apartado 3 de la reflexión.</p>
+<p>La tabla compara los dos aprendizajes. Os ayudará con la última pregunta:</p>
 <table class="tabla-datos">
-  <thead><tr><th></th><th>Aprendizaje supervisado<br><em>(lo que habéis hecho)</em></th><th>Aprendizaje por refuerzo<br><em>(MENACE)</em></th></tr></thead>
+  <thead><tr><th></th><th>Supervisado<br><em>(vuestro reconocedor)</em></th><th>Por refuerzo<br><em>(MENACE)</em></th></tr></thead>
   <tbody>
     <tr><td><strong>Qué recibe</strong></td><td>Ejemplos con la respuesta correcta puesta por una persona.</td><td>Un premio o un castigo después de actuar.</td></tr>
-    <tr><td><strong>Quién sabe la respuesta</strong></td><td>La persona que etiqueta.</td><td>Nadie. Se descubre probando.</td></tr>
-    <tr><td><strong>Cómo mejora</strong></td><td>Con más ejemplos y mejor etiquetados.</td><td>Con más intentos, incluidos los que salen mal.</td></tr>
-    <tr><td><strong>Bueno para</strong></td><td>Clasificar y reconocer: signos, caras, voces, correo basura.</td><td>Decidir y controlar: juegos, robots que andan, conducción.</td></tr>
-    <tr><td><strong>Su punto débil</strong></td><td>Hereda los errores y los sesgos de quien etiqueta.</td><td>Necesita fallar muchísimo antes de acertar.</td></tr>
+    <tr><td><strong>Cómo mejora</strong></td><td>Con más ejemplos y mejor etiquetados.</td><td>Con más intentos, también los que salen mal.</td></tr>
+    <tr><td><strong>Bueno para</strong></td><td>Reconocer: signos, caras, voces, correo basura.</td><td>Decidir: juegos, robots que andan.</td></tr>
+    <tr><td><strong>Su punto débil</strong></td><td>Hereda los errores y los sesgos de quien etiqueta.</td><td>Tiene que fallar muchísimo antes de acertar.</td></tr>
   </tbody>
 </table>
-
-<div class="marco marco-nota">
-  <p class="marco-titulo">Y hay una tercera</p>
-  <p>El <strong>aprendizaje no supervisado</strong>: se le dan datos <em>sin</em> etiquetar y el
-  sistema busca por su cuenta grupos y parecidos. Es lo que hace una plataforma cuando descubre
-  que hay un grupo de gente a la que le gusta lo mismo que a ti, sin que nadie haya definido ese
-  grupo.</p>
-</div>
+<p>Hay una tercera forma, el <strong>aprendizaje no supervisado</strong>: se le dan datos sin etiquetar y busca por su cuenta
+grupos parecidos. Así descubre una plataforma que hay gente con gustos como los tuyos.</p>
 </div>
 </div>
 </article><article id="block-ms7b1w7k-rg4f7abg2" class="box">
@@ -310,8 +239,8 @@ servirá para repasar y para la última pregunta del apartado 3 de la reflexión
 </div>
 </article>
 </div></main><div class="nav-buttons">
-<a href="../html/s5-vuestros-signos.html" title="Anterior" class="nav-button nav-button-left"><span>Anterior</span></a>
-<a href="../html/s7-demo-sesgos-y-etica.html" title="Siguiente" class="nav-button nav-button-right"><span>Siguiente</span></a>
+<a href="../html/s6-entrenar-medir-y-mejorar.html" title="Anterior" class="nav-button nav-button-left"><span>Anterior</span></a>
+<a href="../html/s8-demo-sesgos-y-etica.html" title="Siguiente" class="nav-button nav-button-right"><span>Siguiente</span></a>
 </div>
 <footer id="siteFooter"><div id="siteFooterContent"> <div id="packageLicense" class=""> <p> <span class="license-label">Licencia: </span><span class="license">creative commons: attribution - non commercial - share alike</span></p>
 </div>

@@ -5,7 +5,7 @@
 <meta name="generator" content="eXeLearning v4.0.6">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="exe-pass-score" content="5">
-<title>S7 · Demo, sesgos y ética | Enseña a la máquina: datos, sesgos e inteligencia artificial</title>
+<title>S8 · Demo, sesgos y ética | Enseña a la máquina: datos, sesgos e inteligencia artificial</title>
 <link rel="icon" type="image/x-icon" href="../libs/favicon.ico">
 <meta name="description" content="Unidad de inteligencia artificial y Big Data para 3.º de ESO (Computación y Robótica): datos y metadatos, scraping, aprendizaje automático supervisado con LearningML, aprendizaje por refuerzo y reflexión sobre sesgos y ética de la IA. Reto: reconocedor de signos de la lengua de signos española.">
 <script>document.querySelector("html").classList.add("js");</script><script src="../libs/jquery/jquery.min.js"> </script><script src="../libs/common_i18n.js"> </script><script src="../libs/common.js"> </script><script src="../libs/exe_export.js"> </script><script src="../libs/bootstrap/bootstrap.bundle.min.js"> </script><link rel="stylesheet" href="../libs/bootstrap/bootstrap.min.css">
@@ -29,9 +29,11 @@
 </li>
 <li> <a href="../html/s5-vuestros-signos.html" class="no-ch">S5 · Vuestros signos</a>
 </li>
-<li> <a href="../html/s6-entrenar-y-aprender-por-refuerzo.html" class="no-ch">S6 · Entrenar y aprender por refuerzo</a>
+<li> <a href="../html/s6-entrenar-medir-y-mejorar.html" class="no-ch">S6 · Entrenar, medir y mejorar</a>
 </li>
-<li class="active"> <a href="../html/s7-demo-sesgos-y-etica.html" class="active no-ch">S7 · Demo, sesgos y ética</a>
+<li> <a href="../html/s7-programar-y-aprender-por-refuerzo.html" class="no-ch">S7 · Programar y aprender por refuerzo</a>
+</li>
+<li class="active"> <a href="../html/s8-demo-sesgos-y-etica.html" class="active no-ch">S8 · Demo, sesgos y ética</a>
 </li>
 <li> <a href="../html/chuleta.html" class="no-ch">Chuleta</a>
 </li>
@@ -39,10 +41,10 @@
 </li>
 </ul>
 </nav><main id="20260728120000PAGE07" class="page"> 
-<header class="main-header"> <p class="page-counter"> <span class="page-counter-label">Página </span><span class="page-counter-content"> <strong class="page-counter-current-page">8</strong><span class="page-counter-sep">/</span><strong class="page-counter-total">10</strong></span></p>
+<header class="main-header"> <p class="page-counter"> <span class="page-counter-label">Página </span><span class="page-counter-content"> <strong class="page-counter-current-page">9</strong><span class="page-counter-sep">/</span><strong class="page-counter-total">11</strong></span></p>
 
 <div class="package-header"><p class="package-title">Enseña a la máquina: datos, sesgos e inteligencia artificial</p></div>
-<div class="page-header"><h1 class="page-title">S7 · Demo, sesgos y ética</h1></div>
+<div class="page-header"><h1 class="page-title">S8 · Demo, sesgos y ética</h1></div>
 </header><div id="page-content-20260728120000PAGE07" class="page-content">
 <article id="20260728120000BLK007" class="box no-header">
 <header class="box-head no-icon">
@@ -55,24 +57,21 @@
   <p class="bloque-titulo">De qué va esta sesión</p>
   <p>Última sesión. Enseñáis vuestro reconocedor funcionando y después hacéis lo que casi nadie
   hace: <strong>analizar en serio sus límites</strong>. Con lo que habéis vivido estas semanas
-  vais a entender casos reales de discriminación algorítmica mucho mejor que leyendo cien
-  noticias.</p>
+  vais a entender por qué algunos programas tratan peor a unas personas que a otras.</p>
 </div>
 
 <h2>1. La demo</h2>
 <div class="bloque bloque-actividad">
-  <p class="bloque-titulo">Presentad vuestro reconocedor (5 minutos por equipo)</p>
+  <p class="bloque-titulo">Presentad vuestro reconocedor (3 minutos por equipo)</p>
   <ol>
     <li><strong>Qué hace:</strong> qué signos reconoce y para qué podría servir.</li>
-    <li><strong>Demostradlo</strong>: los signos delante de la cámara si la tenéis; si no,
-    pasando los disfraces con vuestras fotos de prueba.</li>
-    <li><strong>La prueba difícil:</strong> que lo pruebe alguien de otro equipo, con sus propias
-    manos. En directo si hay cámara; con dos o tres fotos suyas hechas al momento si no.</li>
+    <li><strong>Demostradlo</strong> con vuestras fotos de prueba.</li>
+    <li><strong>La prueba difícil:</strong> enseñad qué responde con las fotos de las manos del otro equipo.</li>
     <li><strong>Vuestros números:</strong> cuántas imágenes por clase, cuántas personas
     aportaron, qué porcentaje de acierto habéis medido.</li>
     <li><strong>Qué falla y por qué</strong> creéis que falla.</li>
   </ol>
-  <p>El punto 5 vale tanto como el 2. Un equipo que explica bien por qué su modelo falla ha
+  <p>El punto 5 importa tanto como el 2. Un equipo que explica bien por qué su modelo falla ha
   aprendido más que uno cuyo modelo acierta por casualidad.</p>
 </div>
 
@@ -83,8 +82,7 @@ lo normal si nadie se ocupa de evitarlo.</p>
 
 <div class="marco marco-formula">
   <p class="marco-titulo">Vuestro propio sesgo, medido por vosotros</p>
-  <p>Si vuestro modelo acierta con vuestras manos y falla con las de otro equipo, acabáis de
-  reproducir en pequeño el sesgo algorítmico. La causa es exactamente la misma: el conjunto de
+  <p>Si vuestro modelo acierta con vuestras manos y falla con las de otro equipo, acabáis de reproducir en pequeño lo que pasa con sistemas de grandes empresas. La causa es exactamente la misma: el conjunto de
   entrenamiento representaba a unas pocas personas, no a todas.</p>
 </div>
 
@@ -95,7 +93,7 @@ pasó. Fijaos en la última columna: en los tres, la causa está en los datos.</
   <thead><tr><th>Caso</th><th>Qué pasó</th><th>Por qué</th></tr></thead>
   <tbody>
     <tr><td><strong>Gender Shades</strong> (2018)</td>
-        <td>Un estudio del MIT probó los sistemas de reconocimiento facial de tres grandes empresas. Con hombres de piel clara fallaban menos del 1&nbsp;% de las veces; con mujeres de piel oscura, hasta un 34,7&nbsp;%.</td>
+        <td>Un estudio del MIT probó los programas de tres grandes empresas que adivinan por la cara si alguien es hombre o mujer. Con hombres de piel clara fallaban menos del 1&nbsp;% de las veces; con mujeres de piel oscura, hasta un 34,7&nbsp;%.</td>
         <td>Los conjuntos de imágenes con los que se entrenaron estaban llenos de caras de hombres blancos.</td></tr>
     <tr><td><strong>Detenciones erróneas</strong> (desde 2020)</td>
         <td>En Estados Unidos, una investigación del periódico <em>The Washington Post</em> contó en 2025 al menos ocho personas detenidas por error porque el reconocimiento facial de la policía las confundió con la persona buscada (un <em>falso positivo</em>). Casi todas eran personas negras. Una de ellas, embarazada de ocho meses, pasó once horas detenida.</td>
@@ -135,17 +133,16 @@ febrero de 2025 hay usos de la IA <strong>directamente prohibidos</strong>. Entr
 <div class="bloque bloque-actividad">
   <p class="bloque-titulo">Actividad 10 — El debate que ya tiene respuesta</p>
   <figure><svg viewBox="0 0 560 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Cámara de vigilancia en lo alto de un poste que enfoca una calle; tres personas que pasan aparecen marcadas con recuadros de detección" style="max-width:560px;width:100%;height:auto;display:block;margin:0.8em auto;"><rect x="0" y="0" width="560" height="300" rx="10" fill="#e6f1f2"/><rect x="0" y="252" width="560" height="48" fill="#c3dde0"/><path d="M0 252 H560" stroke="#8fb9be" stroke-width="2"/><polygon points="172,90 290,252 548,252 182,82" fill="#0e5a63" fill-opacity="0.12"/><path d="M172 90 L290 252 M182 82 L548 252" stroke="#0e5a63" stroke-opacity="0.35" stroke-width="1.5" stroke-dasharray="6 5"/><rect x="40" y="40" width="14" height="212" rx="3" fill="#5b6770"/><rect x="40" y="52" width="66" height="10" rx="3" fill="#5b6770"/><g transform="rotate(24 112 58)"><rect x="84" y="40" width="92" height="38" rx="9" fill="#f7f9fa" stroke="#084049" stroke-width="3"/><rect x="78" y="34" width="104" height="10" rx="4" fill="#084049"/><rect x="176" y="46" width="12" height="26" rx="3" fill="#084049"/><circle cx="182" cy="59" r="8" fill="#1d2b33"/><circle cx="184" cy="57" r="3" fill="#8fd3db"/><circle cx="98" cy="62" r="4" fill="#d9342b"/></g><g fill="#33424b"><circle cx="318" cy="200" r="10"/><rect x="306" y="212" width="24" height="40" rx="9"/></g><g fill="#33424b"><circle cx="402" cy="196" r="11"/><rect x="389" y="209" width="26" height="43" rx="10"/></g><g fill="#33424b"><circle cx="488" cy="202" r="9"/><rect x="477" y="213" width="22" height="39" rx="8"/></g><g fill="none" stroke="#e07a1f" stroke-width="2.5" stroke-dasharray="7 4"><rect x="298" y="184" width="40" height="74" rx="3"/><rect x="381" y="179" width="42" height="79" rx="3"/><rect x="470" y="187" width="36" height="71" rx="3"/></g></svg></figure>
-  <p>Imaginad que alguien propone instalar cámaras con IA en las calles de vuestro pueblo para
-  detectar automáticamente a personas sospechosas.</p>
+  <p>Imaginad que alguien propone instalar cámaras con IA en las calles de vuestro pueblo para detectar automáticamente a personas sospechosas. Lo hablamos en voz alta: no se escribe ni se entrega.</p>
   <ol>
-    <li>Antes de mirar la ley: en equipo, dos argumentos a favor y dos en contra.</li>
-    <li>Ahora mirad la lista de prohibiciones de arriba. ¿Sería legal en la UE?</li>
+    <li>Buscad en equipo un argumento a favor y otro en contra.</li>
+    <li>Mirad la lista de prohibiciones de arriba. ¿Sería legal en la UE?</li>
     <li>La pregunta interesante: <strong>¿por qué creéis que se ha prohibido?</strong> Y las
     excepciones que sí se permiten, ¿os parecen razonables o una puerta trasera?</li>
     <li>Conectadlo con lo vuestro: si vuestro modelo falla más con unas manos que con otras,
     ¿qué pasaría si un sistema así fallara más con unas caras que con otras?</li>
   </ol>
-  <p><em>Extensión:</em> probad
+  <p><em>Si os sobra tiempo (voluntario):</em> probad
   <a href="https://www.moralmachine.net/hl/es" target="_blank" rel="noopener">Moral Machine</a>,
   del MIT, donde tenéis que decidir qué debe hacer un coche autónomo ante un accidente
   inevitable. Comparad vuestras respuestas dentro del equipo: ¿coincidís? Si ni siquiera vosotros
@@ -157,10 +154,7 @@ febrero de 2025 hay usos de la IA <strong>directamente prohibidos</strong>. Entr
 <h2>4. Entrega final</h2>
 <div class="bloque bloque-actividad">
   <p class="bloque-titulo">Reflexión sobre datos, sesgos y ética</p>
-  <p>Completad en equipo el documento de reflexión que hay en la tarea de Classroom. Los
-  apartados 1, 2 y 3 ya los rellenasteis en las dos sesiones anteriores (vuestros datos, vuestros
-  resultados y el aprendizaje por refuerzo): repasadlos por si queréis completar algo. Hoy toca
-  del 4 al 7:</p>
+  <p>Abrid el documento de reflexión del equipo. Los apartados 1, 2 y 3 ya están hechos: vuestros datos, vuestros resultados y el aprendizaje por refuerzo. Hoy toca del 4 al 7. <strong>Repartíos</strong>: unas personas escriben el 4 y otras, el 5 y el 6; el 7 lo escribe cada una. Al final, leedlo todo juntos.</p>
   <ol start="4">
     <li><strong>Vuestro sesgo.</strong> ¿Con qué tipo de persona funcionaría peor vuestro
     reconocedor? Sed concretos. ¿Coincide con la predicción que firmasteis? ¿Qué habría que hacer
@@ -178,23 +172,18 @@ febrero de 2025 hay usos de la IA <strong>directamente prohibidos</strong>. Entr
   </ol>
   <div class="marco marco-nota">
     <p class="marco-titulo">Cómo se entrega</p>
-    <p>El documento <strong>ya está en la tarea de Classroom</strong>, con una copia para cada
-    persona: no hay que crear nada ni descargar nada. Lo rellena <strong>una sola persona del
-    equipo</strong>, en su copia, y esa misma persona pulsa <strong>«Entregar»</strong>.</p>
-    <p>Escribid <strong>dentro del documento los nombres de todo el equipo</strong>, en la tabla
-    de la primera página: es lo que permite saber a quién corresponde.</p>
+    <p><strong>En casa, antes de la próxima clase:</strong> una persona del equipo lo descarga con <strong>Archivo → Descargar → Documento PDF</strong>, lo llama <code>reflexion_datos.pdf</code>, lo sube a la tarea <strong>«Reflexión sobre datos, sesgos y ética»</strong> de Moodle y pulsa <strong>«Enviar tarea»</strong>. Después ya no se puede cambiar. La entrega es de todo el equipo.</p>
   </div>
 </div>
 
 <div class="marco marco-nota">
-  <p class="marco-titulo">Checklist del reto (revisad antes de entregar)</p>
+  <p class="marco-titulo">Antes de pulsar «Enviar tarea»</p>
   <ul>
-    <li><code>reto_signos.json</code> — conjunto de imágenes final</li>
-    <li><code>reto_signos.sb3</code> — programa de Scratch con el modelo dentro</li>
-    <li>El <strong>documento de reflexión</strong> relleno y entregado por una persona del equipo, con los nombres de todos dentro</li>
-    <li>Demo hecha en clase, incluida la prueba con otro equipo</li>
-    <li>Reparto de papeles del equipo anotado</li>
+    <li>Los siete apartados están rellenos.</li>
+    <li>Los nombres de todo el equipo están en la tabla de la primera página.</li>
+    <li>En el apartado 7 hay una frase de cada persona.</li>
   </ul>
+  <p>Y ahora que habéis terminado, <strong>borrad la carpeta de Drive con las fotos</strong> y las que queden en los móviles.</p>
 </div>
 </div>
 </div>
@@ -211,7 +200,7 @@ febrero de 2025 hay usos de la IA <strong>directamente prohibidos</strong>. Entr
 </div>
 </article>
 </div></main><div class="nav-buttons">
-<a href="../html/s6-entrenar-y-aprender-por-refuerzo.html" title="Anterior" class="nav-button nav-button-left"><span>Anterior</span></a>
+<a href="../html/s7-programar-y-aprender-por-refuerzo.html" title="Anterior" class="nav-button nav-button-left"><span>Anterior</span></a>
 <a href="../html/chuleta.html" title="Siguiente" class="nav-button nav-button-right"><span>Siguiente</span></a>
 </div>
 <footer id="siteFooter"><div id="siteFooterContent"> <div id="packageLicense" class=""> <p> <span class="license-label">Licencia: </span><span class="license">creative commons: attribution - non commercial - share alike</span></p>

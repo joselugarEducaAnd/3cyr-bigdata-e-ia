@@ -28,9 +28,11 @@
 </li>
 <li> <a href="../html/s5-vuestros-signos.html" class="no-ch">S5 · Vuestros signos</a>
 </li>
-<li> <a href="../html/s6-entrenar-y-aprender-por-refuerzo.html" class="no-ch">S6 · Entrenar y aprender por refuerzo</a>
+<li> <a href="../html/s6-entrenar-medir-y-mejorar.html" class="no-ch">S6 · Entrenar, medir y mejorar</a>
 </li>
-<li> <a href="../html/s7-demo-sesgos-y-etica.html" class="no-ch">S7 · Demo, sesgos y ética</a>
+<li> <a href="../html/s7-programar-y-aprender-por-refuerzo.html" class="no-ch">S7 · Programar y aprender por refuerzo</a>
+</li>
+<li> <a href="../html/s8-demo-sesgos-y-etica.html" class="no-ch">S8 · Demo, sesgos y ética</a>
 </li>
 <li class="active"> <a href="../html/chuleta.html" class="active no-ch">Chuleta</a>
 </li>
@@ -38,7 +40,7 @@
 </li>
 </ul>
 </nav><main id="20260728120000PAGE08" class="page"> 
-<header class="main-header"> <p class="page-counter"> <span class="page-counter-label">Página </span><span class="page-counter-content"> <strong class="page-counter-current-page">9</strong><span class="page-counter-sep">/</span><strong class="page-counter-total">10</strong></span></p>
+<header class="main-header"> <p class="page-counter"> <span class="page-counter-label">Página </span><span class="page-counter-content"> <strong class="page-counter-current-page">10</strong><span class="page-counter-sep">/</span><strong class="page-counter-total">11</strong></span></p>
 
 <div class="package-header"><p class="package-title">Enseña a la máquina: datos, sesgos e inteligencia artificial</p></div>
 <div class="page-header"><h1 class="page-title">Chuleta</h1></div>
@@ -62,9 +64,9 @@
   <tbody>
     <tr><td>Editor de modelos</td>
         <td><a href="https://learningml.org/lml-editor/?locale=es" target="_blank" rel="noopener">learningml.org/lml-editor</a></td>
-        <td>Crear clases, capturar imágenes, entrenar y probar.</td></tr>
+        <td>Crear clases, subir imágenes, entrenar y probar.</td></tr>
     <tr><td>Editor de programación</td>
-        <td><a href="https://learningml.org/lml-scratch/?locale=es" target="_blank" rel="noopener">learningml.org/lml-scratch</a></td>
+        <td><a href="https://learningml.org/lml-scratch-gui/?locale=es" target="_blank" rel="noopener">learningml.org/lml-scratch-gui</a></td>
         <td>Scratch con bloques de aprendizaje automático.</td></tr>
   </tbody>
 </table>
@@ -82,10 +84,10 @@ estrecha).</p>
   <thead><tr><th>Zona</th><th>Botón</th><th>Qué hace</th></tr></thead>
   <tbody>
     <tr><td>Entrenamiento</td><td><strong>Añadir nueva clase</strong></td><td>Crea una categoría (un signo).</td></tr>
-    <tr><td>Entrenamiento (dentro de una clase)</td><td><strong>Cámara</strong> → <strong>Captura</strong> → <strong>Cerrar</strong></td><td>Añade fotos de ejemplo con la webcam.</td></tr>
-    <tr><td>Entrenamiento (dentro de una clase)</td><td><strong>Subir</strong></td><td>Añade imágenes desde archivos (.jpg, .png, .webp, .svg). <strong>Es la vía si no hay webcam.</strong> Con <em>Ctrl</em> o <em>Mayúsculas</em> eliges varias a la vez.</td></tr>
+    
+    <tr><td>Entrenamiento (dentro de una clase)</td><td><strong>Subir</strong></td><td>Añade las fotos (.jpg, .png o .webp). Con <em>Ctrl</em> o <em>Mayúsculas</em> eliges varias a la vez.</td></tr>
     <tr><td>Aprender</td><td><strong>Aprender a reconocer imágenes</strong></td><td>Construye el modelo. Hay que repetirlo cada vez que cambies las imágenes.</td></tr>
-    <tr><td>Probar</td><td><strong>Tomar desde la cámara</strong> / <strong>Subir imágenes</strong></td><td>Prueba el modelo con ejemplos nuevos y muestra la confianza.</td></tr>
+    <tr><td>Probar</td><td><strong>Subir imágenes</strong></td><td>Prueba el modelo con ejemplos nuevos y muestra la confianza.</td></tr>
   </tbody>
 </table>
 
@@ -108,7 +110,7 @@ estrecha).</p>
 <div class="marco marco-nota">
   <p class="marco-titulo">Antes de cerrar el navegador, siempre</p>
   <p>Guarda el <code>.json</code> (y el <code>.sb3</code> si ya has programado) y
-  <strong>súbelos a la tarea de Classroom</strong>. LearningML no guarda nada solo.</p>
+  <strong>súbelos a la tarea del reto en Moodle</strong>. LearningML no guarda nada solo.</p>
 </div>
 
 <h2>Los bloques de learningml en Scratch</h2>
@@ -116,15 +118,14 @@ estrecha).</p>
   <img src="../content/resources/lml_scratch_categoria.png" alt="Columna de categorías del editor de Scratch de LearningML con learningml al final">
   <figcaption>La categoría <strong>learningml</strong> está la última de la columna.</figcaption>
 </figure>
-<p>Sus bloques están en inglés. Estos son los que necesitas:</p>
+<p>Algunos bloques están en inglés. Estos son los que necesitas:</p>
 <table class="tabla-datos">
   <thead><tr><th>Bloque</th><th>Traducción</th><th>Devuelve</th></tr></thead>
   <tbody>
     <tr><td><code>Classify item [ ]</code></td><td>Clasifica</td><td>El nombre de la clase más probable.</td></tr>
     <tr><td><code>Confidence for item [ ]</code></td><td>Confianza</td><td>El porcentaje de seguridad de esa respuesta.</td></tr>
-    <tr><td><code>Turn video [ON]</code></td><td>Activar vídeo</td><td>Enciende la cámara (<code>FLIPPED</code> = modo espejo). Solo con webcam.</td></tr>
-    <tr><td><code>Video Image</code></td><td>Imagen de vídeo</td><td>Lo que ve la cámara ahora. Es lo que le pasas a los dos primeros.</td></tr>
-    <tr><td><code>Current costume</code></td><td>Disfraz actual</td><td><strong>La alternativa sin webcam:</strong> clasifica el disfraz que lleva puesto el objeto.</td></tr>
+    
+    <tr><td><code>disfraz actual</code></td><td>Está en español</td><td>La imagen del disfraz que lleva puesto el objeto. Es lo que le pasas a los dos primeros.</td></tr>
     <tr><td>Menú <code>Model Info</code></td><td>Información del modelo</td><td>Qué modelo hay cargado y qué clases reconoce.</td></tr>
   </tbody>
 </table>
@@ -133,8 +134,9 @@ estrecha).</p>
 <table class="tabla-datos">
   <thead><tr><th>Problema</th><th>Qué hacer</th></tr></thead>
   <tbody>
-    <tr><td>La cámara no se activa</td><td>El navegador pide permiso la primera vez: acéptalo. Comprueba que ninguna otra pestaña la esté usando.</td></tr>
-    <tr><td>Este ordenador no tiene webcam</td><td>Ningún problema: haz las fotos con el móvil, pásalas por Classroom y usa <strong>«Subir»</strong> en vez de «Cámara». En Scratch, disfraces + <code>Current costume</code> en lugar de <code>Video Image</code>. Está explicado en la S4.</td></tr>
+    <tr><td>No sé cómo pasar las fotos al ordenador</td><td>Del móvil a la carpeta de Drive del equipo, y de ahí al ordenador. Está paso a paso en la S4.</td></tr>
+    <tr><td>LearningML tarda mucho o no guarda el archivo</td><td>Las fotos pesan demasiado. Pásalas por <a href="../content/resources/encoger_fotos.html" target="_blank" rel="noopener">Encoger fotos</a> y vuelve a crear las clases con las pequeñas.</td></tr>
+    <tr><td>LearningML no acepta mis fotos</td><td>Seguramente son de un iPhone, en formato <code>.heic</code>. En el móvil: Ajustes → Cámara → Formatos → <strong>Más compatible</strong>, y repítelas.</td></tr>
     <tr><td>El botón de aprender no hace nada</td><td>Hacen falta <strong>al menos dos clases</strong> y varios ejemplos en cada una.</td></tr>
     <tr><td>Tarda muchísimo en entrenar</td><td>Es normal si hay muchas imágenes. Espera a que la barra llegue al final; no recargues.</td></tr>
     <tr><td>El modelo acierta siempre la misma clase</td><td>Clases desequilibradas: una tiene muchas más imágenes que las otras.</td></tr>
@@ -158,7 +160,7 @@ estrecha).</p>
     <tr><td>Generalizar</td><td>Acertar con ejemplos nuevos que no se usaron para entrenar.</td></tr>
     <tr><td>Confianza</td><td>Porcentaje de seguridad con el que el modelo da su respuesta.</td></tr>
     <tr><td>Umbral</td><td>Confianza mínima a partir de la cual el programa da por buena la respuesta del modelo.</td></tr>
-    <tr><td>Sesgo</td><td>Error sistemático del modelo causado por un conjunto de datos poco representativo.</td></tr>
+    <tr><td>Sesgo</td><td>Fallo que se repite siempre con el mismo tipo de personas o de casos, porque había pocos ejemplos suyos entre los datos.</td></tr>
     <tr><td>Dato / metadato</td><td>La información / la información sobre esa información (fecha, lugar, autoría…).</td></tr>
     <tr><td>Big Data</td><td>Volúmenes de datos tan grandes que hacen falta técnicas especiales para tratarlos.</td></tr>
     <tr><td>Scraping</td><td>Recogida automática y masiva de contenido de páginas web.</td></tr>
@@ -169,7 +171,7 @@ estrecha).</p>
 </div>
 </article>
 </div></main><div class="nav-buttons">
-<a href="../html/s7-demo-sesgos-y-etica.html" title="Anterior" class="nav-button nav-button-left"><span>Anterior</span></a>
+<a href="../html/s8-demo-sesgos-y-etica.html" title="Anterior" class="nav-button nav-button-left"><span>Anterior</span></a>
 <a href="../html/para-ir-mas-alla.html" title="Siguiente" class="nav-button nav-button-right"><span>Siguiente</span></a>
 </div>
 <footer id="siteFooter"><div id="siteFooterContent"> <div id="packageLicense" class=""> <p> <span class="license-label">Licencia: </span><span class="license">creative commons: attribution - non commercial - share alike</span></p>

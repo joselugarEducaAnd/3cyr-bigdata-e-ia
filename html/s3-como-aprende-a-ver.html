@@ -31,9 +31,11 @@
 </li>
 <li> <a href="../html/s5-vuestros-signos.html" class="no-ch">S5 · Vuestros signos</a>
 </li>
-<li> <a href="../html/s6-entrenar-y-aprender-por-refuerzo.html" class="no-ch">S6 · Entrenar y aprender por refuerzo</a>
+<li> <a href="../html/s6-entrenar-medir-y-mejorar.html" class="no-ch">S6 · Entrenar, medir y mejorar</a>
 </li>
-<li> <a href="../html/s7-demo-sesgos-y-etica.html" class="no-ch">S7 · Demo, sesgos y ética</a>
+<li> <a href="../html/s7-programar-y-aprender-por-refuerzo.html" class="no-ch">S7 · Programar y aprender por refuerzo</a>
+</li>
+<li> <a href="../html/s8-demo-sesgos-y-etica.html" class="no-ch">S8 · Demo, sesgos y ética</a>
 </li>
 <li> <a href="../html/chuleta.html" class="no-ch">Chuleta</a>
 </li>
@@ -41,7 +43,7 @@
 </li>
 </ul>
 </nav><main id="20260728120000PAGE03" class="page"> 
-<header class="main-header"> <p class="page-counter"> <span class="page-counter-label">Página </span><span class="page-counter-content"> <strong class="page-counter-current-page">4</strong><span class="page-counter-sep">/</span><strong class="page-counter-total">10</strong></span></p>
+<header class="main-header"> <p class="page-counter"> <span class="page-counter-label">Página </span><span class="page-counter-content"> <strong class="page-counter-current-page">4</strong><span class="page-counter-sep">/</span><strong class="page-counter-total">11</strong></span></p>
 
 <div class="package-header"><p class="package-title">Enseña a la máquina: datos, sesgos e inteligencia artificial</p></div>
 <div class="page-header"><h1 class="page-title">S3 · Cómo aprende a ver</h1></div>
@@ -55,10 +57,13 @@
 <div id="20260728120000IDEV003" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;20260728120000IDEV003&quot;}">
 <style>.exe-content{--chrome:#0e5a63;--chrome-osc:#084049;--chrome-tinte:#e6f1f2;--chrome-linea:#c3dde0;}</style><div class="bloque bloque-teoria">
   <p class="bloque-titulo">De qué va esta sesión</p>
-  <p>Hoy empieza el reto. Antes de tocar ninguna herramienta necesitas entender qué está
-  pasando por dentro cuando una máquina «reconoce» una imagen: qué son los ejemplos, las
-  etiquetas, el entrenamiento y el modelo. Y por qué la calidad de tus ejemplos decide el
-  resultado.</p>
+  <p>Primero, el cuestionario de la S1 y la S2. Después empieza el reto: verás qué pasa por dentro cuando una máquina «reconoce» una imagen y formaréis los equipos.</p>
+</div>
+
+<div class="bloque bloque-actividad">
+  <p class="bloque-titulo">Para empezar — Cuestionario: IA, datos y scraping</p>
+  <p>Abre en Moodle <strong>«Cuestionario: IA, datos y scraping»</strong>. Son <strong>20 preguntas</strong> de la S1 y la S2, con una sola respuesta correcta. Se hace una sola vez, en 15 minutos, sin apuntes y con las demás pestañas cerradas.</p>
+  <p>Cada acierto suma 1, cada fallo resta 1/3 y en blanco no resta. Si no lo sabes, mejor déjala en blanco. Al terminar, pulsa <strong>«Enviar todo y terminar»</strong>.</p>
 </div>
 
 <h2>1. Un ordenador no ve una foto: ve números</h2>
@@ -82,12 +87,12 @@ señalando perros: «mira, un perro», «ese también es un perro».</p>
   <p class="bloque-titulo">Actividad 5 — El caso difícil</p>
   <figure><img src="../content/resources/perro_puli.jpg" alt="Perro de raza puli, con el pelo formando largas rastas que le cubren todo el cuerpo"></figure>
   <p>Esto es un perro (raza <em>puli</em>). Sin embargo, mucha gente que lo ve por primera vez
-  duda. En equipo, responded:</p>
+  duda. Hablad de estas preguntas con la persona de al lado. No se escribe ni se entrega: las comentamos en voz alta.</p>
   <ol>
     <li>¿Por qué cuesta reconocerlo como perro?</li>
     <li>Si hubieras aprendido lo que es un perro viendo <strong>solo</strong> pastores alemanes,
     ¿qué pasaría al ver este?</li>
-    <li>Traducidlo a vuestro reto: si entrenáis el reconocedor de signos con <strong>una sola
+    <li>Pensad en el reto de la unidad: si entrenáis un reconocedor de signos con <strong>una sola
     mano</strong> y <strong>un solo fondo</strong>, ¿qué creéis que pasará cuando lo pruebe otra
     persona?</li>
   </ol>
@@ -168,13 +173,12 @@ habla de la fase 2: la máquina aprende de esos ejemplos y construye el modelo.<
 </div>
 
 <p>Un robot aspirador es un agente: percibe con sus sensores, decide hacia dónde ir y se mueve.
-<strong>Vuestro reconocedor de signos también lo será</strong>: percibirá con la cámara, decidirá
+<strong>Vuestro reconocedor de signos también lo será</strong>: percibirá las fotos que le deis, decidirá
 qué signo es y actuará mostrando la letra en pantalla.</p>
 
 <div class="bloque bloque-actividad">
   <p class="bloque-titulo">Actividad 6 — Formad los equipos y repartid papeles</p>
-  <p>A partir de ahora trabajáis en equipo. Repartíos estos cuatro papeles (pueden rotar, pero
-  cada sesión alguien es responsable de cada uno):</p>
+  <p>A partir de ahora trabajáis en equipos de 3 o 4 personas, que os diré en clase. Repartíos estos cuatro papeles. Si sois tres, una persona lleva dos:</p>
   <table class="tabla-datos">
     <thead><tr><th>Papel</th><th>De qué responde</th></tr></thead>
     <tbody>
@@ -184,9 +188,11 @@ qué signo es y actuará mostrando la letra en pantalla.</p>
       <tr><td>Presentación</td><td>La demo final y la reflexión final.</td></tr>
     </tbody>
   </table>
-  <p>Anotad el reparto en un archivo de texto llamado <code>reparto.txt</code> (qué papel tiene
-  cada persona, sin apellidos) y guardadlo: lo subiréis en la <strong>sesión siguiente</strong> a la tarea
-  del reto, que todavía no está abierta.</p>
+  <ol>
+    <li><strong>Cread la carpeta del equipo.</strong> Una persona crea una carpeta en su Drive de educaand y la comparte solo con el resto del equipo: clic derecho → <strong>Compartir</strong>, con permiso de <strong>editor</strong>. Ahí irán las fotos.</li>
+    <li><strong>Anotad el reparto</strong> en un archivo de texto llamado <code>reparto.txt</code>: qué papel tiene cada persona, sin apellidos. Guardadlo en esa carpeta; lo subiréis a Moodle en la próxima sesión.</li>
+  </ol>
+  <p>En casa, practica con los dos ejercicios de aquí abajo. No cuentan para nota.</p>
 </div>
 
 <div class="bloque bloque-nota">
