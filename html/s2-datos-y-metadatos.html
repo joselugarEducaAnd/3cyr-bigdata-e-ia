@@ -143,12 +143,21 @@ el texto. Dos ejemplos más:</p>
     <li>Descarga de la tarea <strong>«Actividades de IA, datos y metadatos»</strong> de Moodle la
     <strong>foto de ejemplo</strong>. Si hay varias, la que yo te diga.</li>
     <li>Ábrela en <a href="https://eraseexif.com/" target="_blank" rel="noopener">EraseEXIF</a>, una web que
-    lee la foto en tu propio navegador, sin subirla a ningún sitio. Busca la fecha, el modelo de cámara y las
-    coordenadas.</li>
-    <li>Copia las coordenadas en un buscador de mapas. ¿Dónde se hizo la foto?</li>
+    lee la foto en tu propio navegador, sin subirla a ningún sitio. Está en inglés: arrastra la foto al recuadro y pulsa <strong>View raw EXIF JSON</strong>. Cada metadato lleva un número delante. Baja dentro del cuadro para verlos todos.</li>
+    <li>Busca la fecha y la hora, la marca y el modelo de la cámara y las coordenadas. La tabla de abajo dice qué número lleva cada uno.</li>
+    <li>Escribe las coordenadas en un buscador de mapas, como en el ejemplo de abajo. ¿Dónde se hizo la foto? Acerca el mapa y escribe el nombre del sitio (una plaza, un parque, un edificio), no solo la ciudad.</li>
     <li>Responde a las tres preguntas del documento: qué sabría de ti quien mirase esa foto, qué es dato y qué
     es metadato, y de dónde salen los metadatos.</li>
   </ol>
+  <table class="tabla-datos">
+    <thead><tr><th>Lo que buscas</th><th>Dónde está</th></tr></thead>
+    <tbody>
+      <tr><td>Marca y modelo</td><td>En <code>0th</code>, los números <code>271</code> y <code>272</code></td></tr>
+      <tr><td>Fecha y hora</td><td>En <code>Exif</code>, el número <code>36867</code>: año, mes, día y hora</td></tr>
+      <tr><td>Coordenadas</td><td>En <code>GPS</code>: la primera es el <code>2</code>, con su letra en el <code>1</code>; la segunda es el <code>4</code>, con su letra en el <code>3</code></td></tr>
+    </tbody>
+  </table>
+  <p><strong>Cómo se leen las coordenadas.</strong> Cada una son tres parejas de números: grados, minutos y segundos. En cada pareja, divide el primero entre el segundo. Un ejemplo de otra foto: 40 y 1, 25 y 1, 1234 y 100, con la letra N, es <strong>40 25 12.34 N</strong>. Escribe las dos seguidas en el buscador, con punto en los decimales y sin olvidar las letras: <code>40 25 12.34 N, 3 42 13.50 W</code>. La <strong>W</strong> es el oeste; si la quitas, el mapa te lleva a otro sitio.</p>
   <p><strong>Usa solo la foto de ejemplo</strong>, nunca una tuya ni de otra persona de clase.</p>
   <p class="destino-entrega"><strong>Dónde:</strong> apartado 3 de tu documento.</p>
 </div>
@@ -225,6 +234,7 @@ borren.</p>
   <p>Hablad de cada caso en grupos de tres o cuatro. Después, <strong>cada persona</strong> escribe en su
   documento si le parece <strong>aceptable</strong>, <strong>discutible</strong> o
   <strong>inaceptable</strong>, y por qué. Puedes no estar de acuerdo con tu grupo.</p>
+  <p>Para decidir, hazte cuatro preguntas en cada caso: ¿hay <strong>datos personales</strong> u obras de alguien? ¿Han dado <strong>permiso</strong>? ¿<strong>Para qué</strong> se usan? ¿Se recoge solo lo necesario? En el porqué, usa alguna de tus respuestas y algo de este apartado. Si eliges «discutible», di <strong>de qué depende</strong>.</p>
   <ol>
     <li>Un programa recorre webs de tiendas y guarda los precios para hacer un comparador.</li>
     <li>Una empresa descarga millones de fotos de particulares en redes sociales para entrenar una IA que genera
@@ -241,7 +251,7 @@ borren.</p>
   <ol>
     <li><strong>Entrega el documento.</strong> Repasa los cuatro apartados, descárgalo con <strong>Archivo →
     Descargar → Documento PDF</strong>, llámalo <code>actividades_ia.pdf</code>, súbelo a la tarea
-    <strong>«Actividades de IA, datos y metadatos»</strong> de Moodle y pulsa <strong>Guardar cambios</strong>.</li>
+    <strong>«Actividades de IA, datos y metadatos»</strong> de Moodle con <strong>Añadir entrega</strong> y pulsa <strong>Guardar cambios</strong>.</li>
     <li><strong>Prepara el cuestionario.</strong> Son 20 preguntas de la S1 y la S2, sin apuntes, al empezar la
     próxima sesión. Practica con el Test de la S1 y con los ejercicios de aquí abajo, que no cuentan para
     nota.</li>

@@ -87,14 +87,20 @@
   <ol>
     <li>Descargad de Moodle vuestro <code>reto_signos.json</code>, cargadlo en
     <a href="https://learningml.org/lml-editor/?locale=es" target="_blank" rel="noopener">el editor de
-    LearningML</a>, pulsad <strong>«Aprender a reconocer imágenes»</strong> y después el <strong>botón del
-    gatito</strong>.</li>
-    <li>Descargad de Drive el <code>.zip</code> pequeño de la S5, donde están las de <code>prueba_signos</code>, y las fotos de <code>otro_equipo</code>, que hay que encoger. Subid las dos como <strong>disfraces</strong>. Las necesitaréis en la demo.</li>
+    LearningML</a>, y pulsad <strong>«Aprender a reconocer imágenes»</strong>.</li>
+    <li><strong>Medid otra vez.</strong> Al volver a entrenar, los números cambian un poco. Descargad de Drive los dos <code>.zip</code> pequeños. Del de la S5, usad solo la subcarpeta <code>prueba_signos</code>; del de <code>otro_equipo</code>, todas las fotos. Pasadlas una a una por la zona <em>Probar</em> y apuntad en su fila la confianza de hoy y, si cambian, la letra y si acierta.</li>
+    <li>Pulsad el <strong>botón del gatito</strong>. En Scratch, subid esas mismas fotos como <strong>disfraces</strong> y borrad los del gato. Las necesitaréis en la demo.</li>
     <li><strong>Decidid vuestro umbral.</strong> Mirad la tabla de la prueba honrada: ¿con qué confianza acertaba
-    vuestro modelo y con cuál fallaba? Elegid el número a partir de ahí.</li>
+    vuestro modelo y con cuál fallaba? Usad las confianzas de hoy, las de las dos pruebas.
+      <ul>
+        <li>Buscad la confianza <strong>más alta de los fallos</strong> y la <strong>más baja de los aciertos</strong>. Si la primera es menor, poned el umbral entre las dos. Por ejemplo, si un modelo de perros y gatos acierta con 75 o más y falla con 58 o menos, vale 66.</li>
+        <li>Si se cruzan, no hay un número perfecto. Si lo peor es que se equivoque, ponedlo justo por encima del fallo más alto; si así no contesta casi nunca, bajadlo un poco y escribid qué fallos dejáis pasar. Si lo peor es que dude, ponedlo justo por debajo del acierto más bajo.</li>
+        <li>Si no hay fallos, ponedlo un poco por debajo del acierto más bajo.</li>
+      </ul>
+    </li>
     <li><strong>Decidid qué hace el programa cuando no está seguro:</strong> qué dice o qué pide a la persona que
-    signa.</li>
-    <li>Montad el programa y comprobad que hace las dos cosas: responder y dudar.</li>
+    signa. Tiene que saber qué hacer después; «Error» no le ayuda. Un cajero, por ejemplo, diría: «No puedo leer la tarjeta. Límpiala y métela otra vez».</li>
+    <li>Montad el programa y comprobad que hace las dos cosas: responder y dudar. Si nunca duda, poned el umbral a 100 un momento, mirad que sale vuestro aviso y volved a poner el vuestro. Al acabar, borrad los bloques sueltos que no uséis.</li>
     <li>Escribid en el <strong>apartado 2 de la reflexión</strong> qué umbral habéis elegido y por qué.</li>
   </ol>
   <p><strong>Si os sobra tiempo (voluntario):</strong> que cambie el fondo según el signo, o que guarde en una lista
@@ -111,6 +117,7 @@
   </ul>
   <p>Pulsad <strong>Guardar cambios</strong> y, <strong>ahora sí, «Enviar tarea»</strong>. Después ya no se puede
   cambiar nada. Basta con que lo haga una persona del equipo.</p>
+  <p><strong>Si no habéis terminado:</strong> subid lo que tengáis, pulsad solo <strong>Guardar cambios</strong> y decídmelo antes de salir.</p>
 </div>
 
 <h2>Parte B · Otra forma de aprender: el refuerzo</h2>
@@ -160,11 +167,11 @@ premios. Nadie le dice qué hacer; solo si le ha salido bien o mal.</p>
   <ol>
     <li>Abrid <a href="https://www.mscroggs.co.uk/menace/" target="_blank" rel="noopener">MENACE</a>. Está en inglés, pero
     se juega solo con el ratón.</li>
-    <li>Jugad <strong>10 partidas</strong> intentando ganar siempre y anotad quién gana cada una. Mirad cómo cambian las
+    <li>Jugad <strong>10 partidas</strong> intentando ganar siempre y anotad en un papel quién gana cada una. Mirad cómo cambian las
     bolitas de las cajas.</li>
     <li>Jugad <strong>otras 10</strong>. ¿Os cuesta más ganar?</li>
   </ol>
-  <p><strong>Responded en el apartado 3 del documento de reflexión.</strong> Si no os da tiempo, lo termináis en casa antes
+  <p><strong>Responded en el apartado 3 del documento de reflexión.</strong> Explicad siempre el porqué, con lo que habéis visto en vuestras partidas. Si no os da tiempo, lo termináis en casa antes
   de la próxima sesión.</p>
   <ul>
     <li>¿Alguien le ha dicho a MENACE cuál es la jugada correcta? Entonces, ¿cómo lo ha aprendido?</li>
